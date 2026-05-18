@@ -2,6 +2,8 @@
 
 REST API backend for the Pauranik Yatra platform — a religious and heritage pilgrimage booking service.
 
+> **Status:** Under active development.
+
 ## Tech Stack
 
 - **Runtime:** Node.js
